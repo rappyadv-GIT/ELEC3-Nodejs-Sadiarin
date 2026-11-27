@@ -1,0 +1,15 @@
+N1 Answers – package.json and node_modules
+
+Name: [ RALPH DAINUEL SADIARIN]  
+Section: [ IV-BSIT-B ]
+
+1. name – The name of your project or package.
+2. version – Shows the current version of your project, like 1.0.0.
+3. description – A short explanation of what your project does.
+4. main – The main file that runs when another program uses your package.
+5. scripts – Contains commands you can run, like `npm start`.
+6. dependencies – Lists the packages needed to run your project.
+7. devDependencies – Lists packages used while developing your project, like tools that automatically restart the server.
+8. node_modules – A folder where npm stores installed packages. You don't need to upload it to GitHub because it can be downloaded again using `npm install`. It should be added to `.gitignore`.
+
+
